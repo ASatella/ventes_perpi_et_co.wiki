@@ -19,3 +19,5 @@ Permet de générer des jeux d'essai et de voir une liste du personnel
 
 **Statistiques** _Reservé aux administrateurs_\
 Permet d'avoir des statistiques comme le nombre total de produit vendu
+
+Passer à l'[installation du logiciel]()
