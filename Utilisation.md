@@ -7,4 +7,23 @@
 > Pour importer dans phpMyAdmin cliquez sur l'onglet 'Importer' ensuite sur 'Parcourir' sélectionnez le fichier que vous voulez importer ensuite cliquez sur 'Exécuter'
 > - Vous pouvez ensuite importer le second fichier `script_remplissage.sql`, celui-là se chargera de remplir certaines tables pour pouvoir essayer directement le logiciel
 ----
+
 ### Utilisation du logiciel
+
+##### Authentification
+> - Au premier lancement du logiciel vous arrivez sur l'écran d'authentification, l'écran d'authentification vous permettra de remplir les informations de connexion au SGBD ainsi que les informations de connexion du personnel.
+>   - IP/Nom du serveur : Sera renseigné dans ce champ le nom ou l'ip du serveur hébergeant MySQL
+>   - Port : Dans ce champ sera renseigné le port de connexion à MySQL (par défaut: 3306)
+>   - Nom de la BDD : Dans ce champ il faudra écrire le nom de la BDD crée dans [Prérequis concernant la BDD (Base de données)](https://github.com/ASatella/ventes_perpi_et_co/wiki/Utilisation#pr%C3%A9requis-concernant-la-bdd-base-de-donn%C3%A9es)
+>   - Nom d'utilisateur SGBD : Ici il faudra écrire le nom d'utilisateur servant à se connecter au gestionnaire de SGBD (ex: phpMyAdmin)
+>   - Mot de passe SGBD : Ici il faudra renseigner le mot de passe servant à se connecter au gestionnaire de SGBD
+>   - Nom d'utilisateur personnel :  Sera à renseigner ici votre nom d'utilisateur ou celui du personnel qui va se connecter
+>   - Mot de passe personnel : Sera à écrire ici votre mot de passe ou celui du personnel qui va se connecter
+> - Si vous avez importé le script `script_remplissage.sql` dans votre SGBD vous aurez accès à deux comptes test pour tester les fonctionnalités du logiciel
+>   - Un compte 'agent'
+>   - Un compte 'administrateur'
+> - Un texte d'état se situant sous le bouton 'Se connecter' vous informera de l'état de la connexion ou de possible erreur de saisie dans les champs
+
+##### Accueil
+
+> - Une fois la connexion effectué vous arrivé sur l'accueil. Ici, vous pourrez voir sous quel rôle vous êtes connecté(e) 
