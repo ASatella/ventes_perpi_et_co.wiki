@@ -17,3 +17,5 @@
 >   - Dans l'invite de commande, rendez vous dans le dossier créer en [Etape #1](https://github.com/ASatella/ventes_perpi_et_co/wiki/installation#etape-1-cr%C3%A9er-le-r%C3%A9pertoire-qui-accueillera-le-r%C3%A9f%C3%A9rentiell) en ecrivant `cd chemin-du-dossier` (Où chemin-du-dossier est le chemin vers le dossier)
 >   - Une fois dans le dossier nous allons donc cloner le référentiel dans ce dossier pour cela nous allons écrire `git clone https://github.com/ASatella/ventes_perpi_et_co.git`
 >   - Patientez que le clonage soit effectué
+
+    L'installation est terminé une fois toutes ces étapes accomplies.
