@@ -28,3 +28,5 @@
 >   git clone https://github.com/ASatella/ventes_perpi_et_co.git
 >   ```
 >   - Patientez que le clonage soit effectué
+
+    L'installation est terminée une fois toutes les étapes effectuées.
