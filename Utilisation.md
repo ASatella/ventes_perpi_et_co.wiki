@@ -26,4 +26,4 @@
 
 ##### Accueil
 
-> - Une fois la connexion effectué vous arrivé sur l'accueil. Ici, vous pourrez voir sous quel rôle vous êtes connecté(e) 
+> - Une fois la connexion effectué vous arrivé sur l'accueil. Ici, vous pourrez voir sous quel rôle vous êtes connecté(e) , et vous déconnecté(e) à l'aide du bouton 'Se déconnecter' qui vous ramenera à l'[Authentification](https://github.com/ASatella/ventes_perpi_et_co/wiki/Utilisation#accueil)
