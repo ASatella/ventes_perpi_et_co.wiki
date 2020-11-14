@@ -5,7 +5,7 @@
 >   - 1ère méthode :
 >       - Clic droit -> Nouveau -> Dossier
 >   - 2ème méthode :
->       - Ouvrez un invite de commande `win + r` et écriver dans la nouvelle fenêtre `cmd` et appuyer sur 'Ok'
+>       - Ouvrez un invite de commande `win + r` et écrivez dans la nouvelle fenêtre `cmd` et appuyer sur 'Ok'
 >       - Ecrivez : 
 >       ```cmd
 >       mkdir nom
