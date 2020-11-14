@@ -10,7 +10,7 @@
 >       ```cmd
 >       mkdir nom
 >       ```
-> (Remplacez nom par le nom du futur répertoire)
+>         Remplacez nom par le nom du futur répertoire
 >
 >   Le répértoire qui accueillera le référentiel est désormais crée
 
@@ -22,7 +22,7 @@
 >   ```cmd
 >   cd chemin-du-dossier
 >   ``` 
-> (Où chemin-du-dossier est le chemin vers le dossier)
+>       Où chemin-du-dossier est le chemin vers le dossier
 >   - Une fois dans le dossier nous allons donc cloner le référentiel dans ce dossier pour cela nous allons écrire :
 >   ```cmd
 >   git clone https://github.com/ASatella/ventes_perpi_et_co.git
