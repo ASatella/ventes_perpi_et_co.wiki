@@ -29,4 +29,5 @@
 >   ```
 >   - Patientez que le clonage soit effectué
 
-    L'installation est terminée une fois toutes les étapes effectuées. Vous pouvez passer à l'[Utilisation](https://github.com/ASatella/ventes_perpi_et_co/wiki/Utilisation)
+    L'installation est terminée une fois toutes les étapes effectuées.
+Vous pouvez passer à l'[Utilisation](https://github.com/ASatella/ventes_perpi_et_co/wiki/Utilisation)
